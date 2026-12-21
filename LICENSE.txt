@@ -1,0 +1,43 @@
+ME-1 Offline Editor
+Copyright (c) 2026 JM and M-Akustik. All rights reserved.
+
+FREEWARE LICENSE
+(the short version: use it all you like, just don't mess with it)
+
+1. Use it. For free.
+   Install it and use it on as many computers as you want: at home, in rehearsal, at a festival,
+   on a rental job you get paid for. No fee, no trial, no "Pro" version waiting around the corner.
+
+2. Don't open the box.
+   Like a sealed amp rack, some things stay closed. You may not:
+   a) modify, translate, adapt or build anything derived from the program;
+   b) decompile, disassemble, reverse engineer it or pull out its code or graphics
+      (except where the law says you may, and only that far);
+   c) sell it, rent it, lease it, sublicense it, or bundle it into anything you charge for.
+      Free means free for everyone, and that includes not becoming someone else's product;
+   d) hand out modified copies, or remove or change this license, the copyright,
+      the names or the logos;
+   e) get around the signature check on updates.
+
+3. Pass it on, as it is.
+   You can give the unmodified installer to anyone, for free, with this license attached.
+   The official place to get it is the project's GitHub Releases page.
+
+4. Saving up for a DiGiCo.
+   Supporting the project is completely voluntary. It unlocks no features: everyone gets the full program.
+   What it does unlock is my will to keep it updated with new stuff and bug fixes. :)
+
+5. Not the manufacturer.
+   This is an unofficial tool. It is not made, endorsed or supported by Allen & Heath.
+   "Allen & Heath" and "ME-1" are trademarks of their owners, named here only to say what this works with.
+
+6. No warranty.
+   The program comes "as is", without any warranty. Treat it like any new patch:
+   check the config on the real device before the doors open. As far as the law allows,
+   the authors are not liable for any damage, lost data or shows that went sideways because of it.
+
+7. Break the rules, lose the pass.
+   If you break these terms, your right to use the program ends.
+
+8. Governing law.
+   This license is governed by the law of the Republic of Poland.
