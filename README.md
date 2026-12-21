@@ -30,7 +30,7 @@ The app updates itself: on start it checks for a new version and asks before ins
 
 **First launch**
 
-- **macOS:** the first run shows "unidentified developer". Right click the app, choose Open, then confirm. The app is free and is not signed with a paid Apple certificate.
+- **macOS:** the first run is blocked as "unidentified developer". Open System Settings, go to Privacy &amp; Security, scroll to the note about the app and click Open Anyway, then confirm. (On older macOS, right clicking the app and choosing Open also works.) The app is free and is not signed with a paid Apple certificate.
 - **Windows:** SmartScreen may warn. Click More info, then Run anyway.
 
 ## What it is
@@ -43,7 +43,7 @@ A faithful virtual ME-1: the same front panel, 128x64 OLED display, keys, encode
 - Opens and saves `.ME1` configurations (USB folder `ME1CFG`) and presets (folder `ME-1PST`), byte for byte
 - Console source list: name the inputs coming from your desk, mark stereo pairs and what is sent to the ME-1 (kept in the app, never written into the device file)
 - Levels, EQ, limiter and groups that match the device's own steps
-- Fully offline. No account, no network, nothing to set up.
+- Works offline. No account and nothing to set up; the only network use is checking this repository for updates on start.
 
 ## How it works
 
