@@ -1,28 +1,70 @@
-# ME-1 Offline Editor
+<p align="center">
+  <img src="icon.png" width="120" alt="ME-1 Offline Editor">
+</p>
 
-Free offline editor and emulator for the Allen & Heath ME-1 personal mixer.
-Prepare configs and presets on your computer, copy them to a USB stick, load them on the ME-1.
+<h1 align="center">ME-1 Offline Editor</h1>
 
-Unofficial tool, not affiliated with Allen & Heath.
+<p align="center">
+  Free offline editor and 1:1 emulator for the Allen &amp; Heath ME-1 personal mixer.
+</p>
+
+<p align="center">
+  Build your monitor mixes on a computer, see exactly what the musician will see, then carry them to the stage on a USB stick.
+</p>
+
+---
+
+> Unofficial tool. Not affiliated with, or endorsed by, Allen &amp; Heath.
 
 ## Download
-Get the installer for Windows, macOS or Linux from **Releases**.
-The app updates itself: it checks for a new version at start and asks before installing.
 
-On macOS the first start shows "unidentified developer": right click the app, choose Open, confirm.
-On Windows SmartScreen may ask: More info, Run anyway.
+Get the installer for your system from the [**Releases**](https://github.com/MacLak01/ME-1-Offline-Editor/releases/latest) page.
 
-## What it does
-- 1:1 emulator of the ME-1 panel, display and menus
-- Opens and saves `.ME1` configs (USB folder `ME1CFG`) and presets (`ME-1PST`)
-- Console source list: channel names, stereo pairs, what is sent to the ME
+| System | Installer |
+| --- | --- |
+| Windows | `.msi` or `.exe` |
+| macOS | `.dmg` |
+| Linux | `.AppImage` or `.deb` |
+
+The app updates itself: on start it checks for a new version and asks before installing.
+
+**First launch**
+
+- **macOS:** the first run shows "unidentified developer". Right click the app, choose Open, then confirm. The app is free and is not signed with a paid Apple certificate.
+- **Windows:** SmartScreen may warn. Click More info, then Run anyway.
+
+## What it is
+
+A faithful virtual ME-1: the same front panel, 128x64 OLED display, keys, encoder and menus as the hardware. Everything works the way it does on the device, so you can prepare a whole show without the mixer in front of you and hand a finished config to the band before soundcheck.
+
+## Features
+
+- 1:1 emulator of the ME-1 panel, OLED display and full menu system
+- Opens and saves `.ME1` configurations (USB folder `ME1CFG`) and presets (folder `ME-1PST`), byte for byte
+- Console source list: name the inputs coming from your desk, mark stereo pairs and what is sent to the ME-1 (kept in the app, never written into the device file)
+- Levels, EQ, limiter and groups that match the device's own steps
+- Fully offline. No account, no network, nothing to set up.
+
+## How it works
+
+1. Build or open a configuration in the editor.
+2. Save it as a `.ME1` file onto a USB stick (configs in `ME1CFG`, presets in `ME-1PST`).
+3. Plug the stick into the ME-1 and recall it.
+
+## Updates
+
+Signed automatic updates. The app checks this repository on start, verifies the update's cryptographic signature, and asks before installing. You can also download any version manually from Releases.
+
+## Support
+
+The app is free and always will be. If it saves you time, you can leave a tip here: [buy me a coffee](https://cuplink.to/jm-m-akustik). It is voluntary and never unlocks anything.
+
+## Report a bug
+
+Open an issue on the [Issues](https://github.com/MacLak01/ME-1-Offline-Editor/issues) page. Please include your system, the app version (Options > About) and the ME-1 firmware version.
 
 ## License
-Free to use, also on paid gigs. Modifying, decompiling and reselling are not allowed.
-See [LICENSE.txt](LICENSE.txt).
 
-## Saving up for a DiGiCo
-The app is complete and free. If it saves you time at a show, you can buy me a coffee (the button in the app).
-It's voluntary and unlocks no features. It does unlock my will to keep it updated with new stuff and bug fixes. :)
+Freeware. Free to use; modification, reverse engineering and resale are not allowed. See [LICENSE.txt](LICENSE.txt).
 
-© 2026 JM and M-Akustik
+Copyright (c) 2026 JM and M-Akustik.
